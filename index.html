@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny Paws Coloring — Official Amazon Books</title>
+  <meta name="description" content="Cute Chibi Baby Animal Coloring Books for Kids Ages 3–8. 50 Big Bold Pages, $9.99 on Amazon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-top: #fff6f2;
+      --bg-bottom: #fde9f0;
+      --card: #ffffff;
+      --ink: #2b2133;
+      --muted: #6c5b75;
+      --accent: #e84b7a;
+      --accent-dark: #c93462;
+      --featured-bg: linear-gradient(135deg, #fff1f5 0%, #fffaf0 100%);
+      --shadow: 0 10px 26px rgba(84, 39, 66, 0.08);
+      --shadow-hover: 0 14px 32px rgba(232, 75, 122, 0.18);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 48px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff7aa2, #ffb46b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      box-shadow: 0 10px 24px rgba(232, 75, 122, 0.25);
+      border: 4px solid #fff;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-align: center;
+      margin-bottom: 6px;
+    }
+    .tagline {
+      font-size: 0.96rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.45;
+      max-width: 380px;
+      margin-bottom: 22px;
+      font-weight: 700;
+    }
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 2px solid rgba(232, 75, 122, 0.14);
+      border-radius: 20px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+      outline: none;
+    }
+    .card.featured {
+      background: var(--featured-bg);
+      border: 2.5px solid var(--accent);
+    }
+    .icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      background: #fff3f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+    }
+    .meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #ffe0ea;
+      color: var(--accent-dark);
+    }
+    .card.featured .badge {
+      background: var(--accent);
+      color: #fff;
+    }
+    .title {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+    .cta {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin-top: 5px;
+    }
+    .arrow {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    footer {
+      margin-top: 26px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="avatar" aria-hidden="true">🐾</div>
+    <h1>Tiny Paws Coloring</h1>
+    <p class="tagline">Cute Chibi Baby Animal Coloring Books for Kids Ages 3–8 • 50 Big Bold Pages • $9.99 on Amazon</p>
+
+    <section class="links" id="links">
+      <a class="card featured" href="https://www.amazon.com/dp/B0HWJVGBNP" target="_blank" rel="noopener noreferrer">
+        <div class="icon">🦖</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">LIVE NOW • NEW</span></div>
+          <div class="title">Baby Animals Dinosaur Adventures</div>
+          <div class="sub">50 Big Bold Chibi Dino Pages • Ages 3–8</div>
+          <div class="cta">$9.99 on Amazon →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/dp/B0HX1TBG31" target="_blank" rel="noopener noreferrer">
+        <div class="icon">🐮</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">NEW</span></div>
+          <div class="title">Baby Animals Farm Fun</div>
+          <div class="sub">50 Cute Baby Farm Animal Scenes • Ages 3–8</div>
+          <div class="cta">$9.99 on Amazon →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/dp/B0HWDMKJVW" target="_blank" rel="noopener noreferrer">
+        <div class="icon">🎄</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">LIVE NOW</span></div>
+          <div class="title">Baby Animals Christmas Adventures</div>
+          <div class="sub">50 Cozy Holiday Coloring Pages • Ages 3–8</div>
+          <div class="cta">$9.99 on Amazon →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/dp/B0HWDBQF66" target="_blank" rel="noopener noreferrer">
+        <div class="icon">🏖️</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">LIVE NOW</span></div>
+          <div class="title">Baby Animals Beach Day</div>
+          <div class="sub">50 Sunny Beach &amp; Ocean Pages • Ages 3–8</div>
+          <div class="cta">$9.99 on Amazon →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/s?k=%22Tiny+Paws+Coloring%22&amp;i=stripbooks" target="_blank" rel="noopener noreferrer">
+        <div class="icon">💕</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">IN REVIEW</span></div>
+          <div class="title">Baby Animals Valentine's Day</div>
+          <div class="sub">50 Sweet Hearts &amp; Friendship Pages • Ages 3–8</div>
+          <div class="cta">Coming Soon • $9.99 →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/s?k=%22Tiny+Paws+Coloring%22&amp;i=stripbooks" target="_blank" rel="noopener noreferrer">
+        <div class="icon">🐾</div>
+        <div class="meta">
+          <div class="top-row"><span class="badge">FULL CATALOG</span></div>
+          <div class="title">Shop All Tiny Paws Coloring Books</div>
+          <div class="sub">View the complete Tiny Paws Coloring catalog on Amazon</div>
+          <div class="cta">Amazon Author Store →</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+    </section>
+
+    <footer>© 2026 Tiny Paws Coloring • Direct Amazon KDP Links</footer>
+  </main>
+
+  <script>
+    fetch('./books.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((items) => {
+        if (!Array.isArray(items) || !items.length) return;
+        const container = document.getElementById('links');
+        container.innerHTML = items.map((b) => `
+          <a class="card${b.featured ? ' featured' : ''}" href="${b.url}" target="_blank" rel="noopener noreferrer">
+            <div class="icon">${b.emoji || '🐾'}</div>
+            <div class="meta">
+              <div class="top-row"><span class="badge">${b.badge || ''}</span></div>
+              <div class="title">${b.title}</div>
+              <div class="sub">${b.subtitle || ''}</div>
+              <div class="cta">${b.price || 'View on Amazon'} →</div>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+        `).join('');
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

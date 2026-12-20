@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Baby Animals Dinosaur Adventures",
+    "subtitle": "50 Big Bold Chibi Dino Pages • Ages 3–8",
+    "price": "$9.99 on Amazon",
+    "badge": "LIVE NOW • NEW",
+    "featured": true,
+    "emoji": "🦖",
+    "url": "https://www.amazon.com/dp/B0HWJVGBNP"
+  },
+  {
+    "title": "Baby Animals Farm Fun",
+    "subtitle": "50 Cute Baby Farm Animal Scenes • Ages 3–8",
+    "price": "$9.99 on Amazon",
+    "badge": "NEW",
+    "featured": false,
+    "emoji": "🐮",
+    "url": "https://www.amazon.com/dp/B0HX1TBG31"
+  },
+  {
+    "title": "Baby Animals Christmas Adventures",
+    "subtitle": "50 Cozy Holiday Coloring Pages • Ages 3–8",
+    "price": "$9.99 on Amazon",
+    "badge": "LIVE NOW",
+    "featured": false,
+    "emoji": "🎄",
+    "url": "https://www.amazon.com/dp/B0HWDMKJVW"
+  },
+  {
+    "title": "Baby Animals Beach Day",
+    "subtitle": "50 Sunny Beach & Ocean Pages • Ages 3–8",
+    "price": "$9.99 on Amazon",
+    "badge": "LIVE NOW",
+    "featured": false,
+    "emoji": "🏖️",
+    "url": "https://www.amazon.com/dp/B0HWDBQF66"
+  },
+  {
+    "title": "Baby Animals Valentine's Day",
+    "subtitle": "50 Sweet Hearts & Friendship Pages • Ages 3–8",
+    "price": "Coming Soon • $9.99",
+    "badge": "IN REVIEW",
+    "featured": false,
+    "emoji": "💕",
+    "url": "https://www.amazon.com/s?k=%22Tiny+Paws+Coloring%22&i=stripbooks"
+  },
+  {
+    "title": "Shop All Tiny Paws Coloring Books",
+    "subtitle": "View the complete Tiny Paws Coloring catalog on Amazon",
+    "price": "Amazon Author Store",
+    "badge": "FULL CATALOG",
+    "featured": false,
+    "emoji": "🐾",
+    "url": "https://www.amazon.com/s?k=%22Tiny+Paws+Coloring%22&i=stripbooks"
+  }
+]
