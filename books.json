@@ -1,29 +1,38 @@
 [
   {
     "title": "Baby Animals Dinosaur Adventures",
-    "subtitle": "50 Big Bold Chibi Dino Pages \u2022 Ages 3\u20138",
-    "price": "$9.99 on Amazon",
-    "badge": "LIVE NOW \u2022 NEW",
+    "subtitle": "50 Big Bold Chibi Dino Pages • Ages 3–8",
+    "benefit": "Big, friendly chibi dinos with thick outlines little hands can color inside.",
+    "price": "$9.99",
+    "pages": 50,
+    "ages": "3–8",
+    "badge": "NEW • 50 PAGES",
     "featured": true,
-    "emoji": "\ud83e\udd96",
+    "status": "live",
     "url": "https://www.amazon.com/dp/B0HWJVGBNP"
   },
   {
     "title": "Baby Animals Christmas Adventures",
-    "subtitle": "24 Cozy Holiday Coloring Pages \u2022 Ages 3\u20138",
-    "price": "$9.99 on Amazon",
-    "badge": "LIVE NOW",
+    "subtitle": "24 Cozy Holiday Coloring Pages • Ages 3–8",
+    "benefit": "Cozy holiday scenes that keep little ones happily busy on winter break.",
+    "price": "$9.99",
+    "pages": 24,
+    "ages": "3–8",
+    "badge": "HOLIDAY FAVORITE • 24 PAGES",
     "featured": false,
-    "emoji": "\ud83c\udf84",
+    "status": "live",
     "url": "https://www.amazon.com/dp/B0HWDMKJVW"
   },
   {
     "title": "Baby Animals Beach Day",
-    "subtitle": "24 Sunny Beach & Ocean Pages \u2022 Ages 3\u20138",
-    "price": "$9.99 on Amazon",
-    "badge": "LIVE NOW",
+    "subtitle": "24 Sunny Beach & Ocean Pages • Ages 3–8",
+    "benefit": "Sunny sandcastles and ocean friends for calm, screen-free fun.",
+    "price": "$9.99",
+    "pages": 24,
+    "ages": "3–8",
+    "badge": "SUNNY FUN • 24 PAGES",
     "featured": false,
-    "emoji": "\ud83c\udfd6\ufe0f",
+    "status": "live",
     "url": "https://www.amazon.com/dp/B0HWDBQF66"
   }
 ]
