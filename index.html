@@ -144,6 +144,20 @@
       box-shadow: 0 3px 8px rgba(120, 80, 50, 0.07);
     }
     .trust .ico { display: block; font-size: 1.6rem; margin-bottom: 5px; }
+    .sampler {
+      display: block; width: 100%; margin-top: 22px; text-decoration: none; color: var(--ink);
+      background: linear-gradient(135deg, #FFF1C9 0%, #FFE3D1 100%);
+      border: 3px solid #FFD166; border-radius: 24px; padding: 16px 16px 14px;
+      text-align: center; box-shadow: var(--shadow);
+    }
+    .sampler:hover, .sampler:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .sampler:focus-visible { outline: 3px solid var(--coral-dark); outline-offset: 3px; }
+    .sampler .s-title { display: block; font-family: 'Fredoka', 'Nunito', sans-serif; font-size: 1.08rem; font-weight: 600; }
+    .sampler .s-sub { display: block; margin-top: 4px; font-size: 0.84rem; font-weight: 700; color: var(--muted); }
+    .sampler .s-btn {
+      display: inline-block; margin-top: 10px; padding: 8px 18px; border-radius: 999px;
+      background: var(--coral); color: #fff; font-weight: 800; font-size: 0.9rem;
+    }
     footer { margin-top: 22px; font-size: 0.78rem; color: var(--muted); text-align: center; font-weight: 700; }
     @media (max-width: 400px) {
       body { padding: 24px 12px 36px; }
@@ -233,6 +247,12 @@
         </div>
       </a>
     </section>
+
+    <a class="sampler" href="assets/TinyPaws_Free_3Page_Sampler.pdf" target="_blank" rel="noopener" aria-label="Download the free 3-page printable Tiny Paws coloring sampler PDF">
+      <span class="s-title">🎁 Free 3-Page Printable Coloring Sampler (PDF)</span>
+      <span class="s-sub">Try before you buy: 3 bold, easy pages from our Valentine's Day and Dinosaur Adventures books. Print at home on US Letter paper.</span>
+      <span class="s-btn">Download Free PDF ↓</span>
+    </a>
 
     <section class="trust" aria-labelledby="trust-title">
       <h2 id="trust-title">Why Parents Love Tiny Paws</h2>
